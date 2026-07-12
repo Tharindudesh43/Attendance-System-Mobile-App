@@ -63,3 +63,7 @@ dependencies {
 
     implementation("com.google.firebase:firebase-analytics")
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
